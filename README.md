@@ -104,8 +104,6 @@ The furthest I've taken it is a full CMS, where even the page layouts are settin
   <img src="https://raw.githubusercontent.com/Rahimeen-Altaf/Rahimeen-Altaf/main/assets/stats-light.svg" alt="My GitHub contributions over the last year, by week" width="100%">
 </picture>
 
-Most of this is in private repositories. [A small script](scripts/build.mjs) updates the chart every night.
-
 ## Contact
 
 [Portfolio](https://rahimeen.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rahimeen-abbasi)
